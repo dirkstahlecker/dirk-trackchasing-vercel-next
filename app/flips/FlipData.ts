@@ -482,5 +482,5 @@ export const FlipsData: TrackVideo[] = [
   { num: 786, track: "Eldora Speedway", url: "https://youtu.be/RZ7bqbENbAY" },
   { num: 787, track: "Eldora Speedway", url: "https://youtu.be/8dAcDn0us8I" },
   { num: 788, track: "Eldora Speedway", url: "https://youtu.be/r_Ng9pPKs-c" },
-
+  { num: 799, track: "Plaza Park Raceway", url: "https://youtu.be/d2w1lW9NwTk" },
 ];
