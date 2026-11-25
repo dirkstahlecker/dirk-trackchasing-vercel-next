@@ -5278,6 +5278,25 @@ const trackDataString = `{
     "Longitude": "-114.2495705",
     "ID": "Havasu_95_Speedway",
     "Races": "1"
+  },
+  "298": {
+    "Track": "Plaza Park Raceway",
+    "Date": "2026-11-23T05:00:00.000Z",
+    "State": "CA",
+    "City": "Visalia",
+    "Country": "United States",
+    "Type": "Oval",
+    "Surface": "Dirt",
+    "Length": "0.2",
+    "Recap": "https://docs.google.com/document/d/17JxkZCeGyUSQPheSYa51V8w5SHgkKpYYRytzBDokWQc/edit?usp=sharing",
+    "Status": "Permanent",
+    "Setting": "Outdoor",
+    "Place": "Racetrack",
+    "Character": "A Lot of Character",
+    "Latitude": "36.3227235942425",
+    "Longitude": "-119.389403817676",
+    "ID": "Plaza_Park_Raceway",
+    "Races": "1"
   }
 }` 
 
