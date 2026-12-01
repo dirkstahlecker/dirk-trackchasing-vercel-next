@@ -356,6 +356,7 @@ export const FlipsData: TrackVideo[] = [
   { num: 609, track: "Ventura Raceway", url: "https://youtu.be/mep4R0741yM", notes: ["Practice"] },
   { num: 610, track: "Ventura Raceway", url: "https://youtu.be/O12N3tsPKuw", notes: ["Practice"] },
   { num: 612, track: "Ventura Raceway", url: "https://youtu.be/6Ppu-6g3KFM" },
+  { num: 613, track: "Ventura Raceway", url: "https://youtu.be/f4UCSatC-2o" },
   { num: 614, track: "Ventura Raceway", url: "https://youtu.be/3n5G9GF2P0M" },
   { num: 615, track: "Gateway Dirt Nationals", url: "https://youtu.be/B2cYCKM6cDw" },
   { num: 616, track: "PPL Center", url: "https://youtu.be/N38cpqYlY6k" },
@@ -482,5 +483,8 @@ export const FlipsData: TrackVideo[] = [
   { num: 786, track: "Eldora Speedway", url: "https://youtu.be/RZ7bqbENbAY" },
   { num: 787, track: "Eldora Speedway", url: "https://youtu.be/8dAcDn0us8I" },
   { num: 788, track: "Eldora Speedway", url: "https://youtu.be/r_Ng9pPKs-c" },
+  { num: 789, track: "Mohave Valley Raceway", url: "https://youtu.be/NSR2f_A8TCk" },
+  { num: 794, track: "Merced Speedway", url: "https://youtube.com/shorts/D5Ivy0_2v_g" },
   { num: 799, track: "Plaza Park Raceway", url: "https://youtu.be/d2w1lW9NwTk" },
+
 ];
