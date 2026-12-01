@@ -486,5 +486,7 @@ export const FlipsData: TrackVideo[] = [
   { num: 789, track: "Mohave Valley Raceway", url: "https://youtu.be/NSR2f_A8TCk" },
   { num: 794, track: "Merced Speedway", url: "https://youtube.com/shorts/D5Ivy0_2v_g" },
   { num: 799, track: "Plaza Park Raceway", url: "https://youtu.be/d2w1lW9NwTk" },
+  { num: 800, track: "Plaza Park Raceway", url: "https://youtu.be/LavdD2qqkmk" },
+  { num: 811, track: "Ventura Raceway", url: "https://youtu.be/GVFjO7nvlyo" },
 
 ];
