@@ -487,6 +487,9 @@ export const FlipsData: TrackVideo[] = [
   { num: 794, track: "Merced Speedway", url: "https://youtube.com/shorts/D5Ivy0_2v_g" },
   { num: 799, track: "Plaza Park Raceway", url: "https://youtu.be/d2w1lW9NwTk" },
   { num: 800, track: "Plaza Park Raceway", url: "https://youtu.be/LavdD2qqkmk" },
+  { num: 801, track: "Ventura Raceway", url: "https://youtu.be/g0Z6PWf29EA" },
+  { num: 807, track: "Ventura Raceway", url: "https://youtu.be/ow2P6GBY7mE" },
   { num: 811, track: "Ventura Raceway", url: "https://youtu.be/GVFjO7nvlyo" },
+  { num: 812, track: "Ventura Raceway", url: "https://youtu.be/oZw5DPHB7uI" },
 
 ];
