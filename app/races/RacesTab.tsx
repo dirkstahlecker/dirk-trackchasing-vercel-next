@@ -56,7 +56,7 @@ function renderStats() {
   trackDataJson.forEach((trackInfo: TrackRecord, trackNum: number) => {
     statesSet.add(trackInfo.State)
   })
-  //remove provinces
+  //remove provinces, UK, and DC
   statesSet.delete("QC")
   statesSet.delete("NL")
   statesSet.delete("PE")
@@ -70,6 +70,8 @@ function renderStats() {
   statesSet.delete("YT")
   statesSet.delete("NT")
   statesSet.delete("NU")
+  statesSet.delete("UK")
+  statesSet.delete("DC")
   let totalStates: number = statesSet.size;
 
   return <>
