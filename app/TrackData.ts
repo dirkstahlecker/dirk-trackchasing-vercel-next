@@ -5297,6 +5297,25 @@ const trackDataString = `{
     "Longitude": "-119.389403817676",
     "ID": "Plaza_Park_Raceway",
     "Races": "1"
+  },
+  "299": {
+    "Track": "Allen County War Memorial Coliseum",
+    "Date": "2026-11-18T05:00:00.000Z",
+    "State": "IN",
+    "City": "Fort Wayne",
+    "Country": "United States",
+    "Type": "Oval",
+    "Surface": "Asphalt",
+    "Length": "0.14",
+    "Recap": "https://docs.google.com/document/d/1LNrHQIVCGFclTvXlM04H6j0Q4MlHhEQSlDQN1uJWPKk/edit?usp=sharing",
+    "Status": "Temporary",
+    "Setting": "Indoor",
+    "Place": "Racetrack",
+    "Character": "A Lot of Character",
+    "Latitude": "41.1143742274186",
+    "Longitude": "-85.1246253709023",
+    "ID": "Allen_County_War_Memorial_Coliseum",
+    "Races": "1"
   }
 }` 
 
