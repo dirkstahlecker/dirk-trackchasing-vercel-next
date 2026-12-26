@@ -500,5 +500,6 @@ export const FlipsData: TrackVideo[] = [
   { num: 810, track: "Ventura Raceway", url: "https://youtube.com/shorts/VbHx224wQA4" },
   { num: 811, track: "Ventura Raceway", url: "https://youtu.be/GVFjO7nvlyo" },
   { num: 812, track: "Ventura Raceway", url: "https://youtu.be/oZw5DPHB7uI" },
-
+  { num: 817, track: "Allen County War Memorial Coliseum", url: "https://youtu.be/GCocYBBcv9U", additionalNum: [819] },
+  { num: 819, track: "Allen County War Memorial Coliseum", url: "https://youtu.be/5wQjRafYLs4" },
 ];
